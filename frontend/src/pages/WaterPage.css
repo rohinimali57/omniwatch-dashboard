@@ -1,0 +1,288 @@
+.water-page {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Banner */
+.water-banner {
+    background: #f0f7ff;
+    border: 1px solid #d1e6ff;
+    border-left: 4px solid #0056b3;
+    padding: 1rem 1.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    color: #2d3748;
+    line-height: 1.5;
+}
+
+/* Section Header */
+.section-divider {
+    border-bottom: 2px solid #e2e8f0;
+    margin: 0.5rem 0 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.section-divider span {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #a0aec0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Custom KPI Grid */
+.water-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+    .water-kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .water-kpi-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.water-kpi-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.water-kpi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.water-kpi-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.water-kpi-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a202c;
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.water-kpi-value span {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #718096;
+}
+
+.water-kpi-subtitle {
+    font-size: 0.8rem;
+    color: #718096;
+    margin-top: 0.2rem;
+}
+
+.water-kpi-trend {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    align-self: flex-start;
+}
+
+.water-trend-yellow {
+    background: #fffff0;
+    color: #d69e2e;
+}
+
+.water-trend-red {
+    background: #fff5f5;
+    color: #e53e3e;
+}
+
+.water-trend-green {
+    background: #f0fff4;
+    color: #38a169;
+}
+
+/* Two Column Layout */
+.water-content-row {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+    .water-content-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.water-gauge-container, .water-table-container {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.water-widget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.water-widget-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.water-widget-body {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Custom Gauge CSS */
+.gauge-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.gauge-arc-wrapper {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.gauge-arc-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 20px solid #edf2f7;
+    box-sizing: border-box;
+}
+
+.gauge-arc-value {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 20px solid transparent;
+    border-top-color: #38a169;
+    border-left-color: #38a169;
+    box-sizing: border-box;
+    transform: rotate(45deg); /* Starts at bottom if not clipped */
+}
+
+/* Adjusting rotation for 82% */
+/* Full span is 180deg (-45 to 135 roughly if border is top and left) */
+.gauge-arc-value.at-82 {
+    transform: rotate(100.6deg); /* Math: -45 + (180 * 0.82) = 102.6deg */
+}
+
+.gauge-percentage {
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a202c;
+}
+
+.gauge-labels {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.gauge-threshold-text {
+    font-size: 0.75rem;
+    color: #718096;
+}
+
+.gauge-warning-text {
+    font-size: 0.75rem;
+    color: #dd6b20;
+    font-weight: 600;
+}
+
+/* Table Styles */
+.water-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.water-table th {
+    text-align: left;
+    padding: 0.75rem 1rem;
+    color: #718096;
+    font-weight: 700;
+    border-bottom: 2px solid #e2e8f0;
+    text-transform: uppercase;
+}
+
+.water-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #edf2f7;
+    color: #2d3748;
+}
+
+.water-table tr:last-child td {
+    border-bottom: none;
+}
+
+.status-ok {
+    background: #e6fffa;
+    color: #319795;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.status-high {
+    background: #fffff0;
+    color: #d69e2e;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}

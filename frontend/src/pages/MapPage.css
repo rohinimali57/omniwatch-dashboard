@@ -1,0 +1,53 @@
+.map-page {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+}
+
+.map-container-wrapper {
+    padding: 0.5rem;
+    background: var(--bg-secondary);
+}
+
+.map-popup h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1rem;
+    color: var(--bg-primary);
+}
+
+.map-popup p {
+    margin: 0.25rem 0;
+    font-size: 0.85rem;
+    color: #333;
+}
+
+.status-text {
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+
+.status-text.online { color: #238636; }
+.status-text.offline { color: #f85149; }
+
+.popup-data {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #555;
+    margin-top: 0.5rem;
+}
+
+/* Fix popup styling to be readable on dark theme app but leaflet popups have white bg by default */
+.leaflet-popup-content-wrapper {
+    background: #fff;
+    color: #333;
+}

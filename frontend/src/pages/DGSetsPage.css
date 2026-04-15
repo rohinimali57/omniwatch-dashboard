@@ -1,0 +1,228 @@
+.dgsets-page {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Banner */
+.dgsets-banner {
+    background: #fffdf5;
+    border: 1px solid #ecc94b;
+    border-left: 4px solid #d69e2e;
+    padding: 1rem 1.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    color: #744210;
+    line-height: 1.5;
+}
+
+.dgsets-banner strong {
+    color: #b7791f;
+}
+
+/* Section Header */
+.section-divider {
+    border-bottom: 2px solid #e2e8f0;
+    margin: 0.5rem 0 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.section-divider span {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #a0aec0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Attributes Grid */
+.dgsets-attributes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .dgsets-attributes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.dgsets-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.dgsets-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dgsets-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.dgsets-card-body {
+    padding: 1.5rem;
+}
+
+.dgsets-card-footer {
+    padding: 1rem 1.5rem;
+    font-size: 0.75rem;
+    color: #a0aec0;
+    border-top: 1px solid #e2e8f0;
+    background: #fafafc;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Attribute Table elements */
+.attr-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.attr-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.attr-row:last-child {
+    border-bottom: none;
+}
+
+.attr-label {
+    flex: 2;
+    font-size: 0.85rem;
+    color: #718096;
+    font-weight: 500;
+}
+
+.attr-value {
+    flex: 1;
+    font-size: 0.9rem;
+    color: #2d3748;
+    font-weight: 700;
+}
+
+.attr-unit {
+    font-size: 0.8rem;
+    color: #a0aec0;
+}
+
+.attr-status {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.status-pending {
+    background: #edf2f7;
+    color: #718096;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+/* Custom Badges */
+.badge-tag {
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+.attr-tag {
+    background: #fffaf0;
+    color: #c05621;
+}
+
+.gauge-tag {
+    background: #faf5ff;
+    color: #805ad5;
+}
+
+/* Gauge Grid */
+.dgsets-gauges-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .dgsets-gauges-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .dgsets-gauges-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Pending Gauge Styling */
+.dgsets-gauge-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.dgsets-gauge-arc-wrapper {
+    position: relative;
+    width: 160px;
+    height: 80px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.dgsets-gauge-arc-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 15px solid #e2e8f0;
+    box-sizing: border-box;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+}
+
+.dgsets-gauge-percentage {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #a0aec0;
+}
+
+.dgsets-gauge-labels {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.dgsets-gauge-threshold-text {
+    font-size: 0.75rem;
+    color: #a0aec0;
+}

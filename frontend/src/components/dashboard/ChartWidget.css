@@ -1,0 +1,15 @@
+.chart-widget {
+    margin-bottom: 0px;
+}
+
+.chart-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.chart-container {
+    width: 100%;
+    margin-top: 1rem;
+}

@@ -1,0 +1,220 @@
+.energy-page {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Banner */
+.energy-banner {
+    background: #f0f7ff;
+    border: 1px solid #d1e6ff;
+    border-left: 4px solid #0056b3;
+    padding: 1rem 1.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    color: #2d3748;
+    line-height: 1.5;
+}
+
+/* Section Header */
+.section-divider {
+    border-bottom: 2px solid #e2e8f0;
+    margin: 0.5rem 0 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.section-divider span {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #a0aec0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Custom KPI Grid */
+.energy-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+    .energy-kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .energy-kpi-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.energy-kpi-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.energy-kpi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.energy-kpi-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.energy-kpi-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a202c;
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.energy-kpi-value span {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #718096;
+}
+
+.energy-kpi-subtitle {
+    font-size: 0.8rem;
+    color: #718096;
+    margin-top: 0.2rem;
+}
+
+.energy-kpi-trend {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    align-self: flex-start;
+}
+
+.energy-trend-up {
+    background: #fdf2f8;
+    color: #d53f8c;
+}
+
+.energy-trend-down {
+    background: #f0fff4;
+    color: #38a169;
+}
+
+.energy-trend-neutral {
+    background: #fffaf0;
+    color: #dd6b20;
+}
+
+/* Two Column Layout */
+.energy-content-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+    .energy-content-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.energy-chart-container, .energy-table-container {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.energy-widget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.energy-widget-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.energy-widget-body {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.energy-widget-footer {
+    padding: 1rem 1.5rem;
+    font-size: 0.75rem;
+    color: #a0aec0;
+    border-top: 1px solid #e2e8f0;
+    background: #fafafc;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Table Styles */
+.energy-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.energy-table th {
+    text-align: left;
+    padding: 0.75rem 1rem;
+    color: #718096;
+    font-weight: 700;
+    border-bottom: 2px solid #e2e8f0;
+    text-transform: uppercase;
+}
+
+.energy-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #edf2f7;
+    color: #2d3748;
+}
+
+.energy-table tr:last-child td {
+    border-bottom: none;
+}
+
+.status-ok {
+    background: #e6fffa;
+    color: #319795;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.status-high {
+    background: #fffff0;
+    color: #d69e2e;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}

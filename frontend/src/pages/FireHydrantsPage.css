@@ -1,0 +1,264 @@
+.firehydrants-page {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Banner */
+.firehydrants-banner {
+    background: #fff5f5;
+    border: 1px solid #feb2b2;
+    border-left: 4px solid #c53030;
+    padding: 1rem 1.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    color: #742a2a;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.firehydrants-banner-icon {
+    width: 12px;
+    height: 12px;
+    background-color: #c53030;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.firehydrants-banner strong {
+    color: #9b2c2c;
+}
+
+/* Two Column Layout */
+.firehydrants-top-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+    .firehydrants-top-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Common Card */
+.firehydrants-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.firehydrants-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.firehydrants-card-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.firehydrants-card-body {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.firehydrants-card-footer {
+    padding: 1rem 1.5rem;
+    font-size: 0.75rem;
+    color: #a0aec0;
+    border-top: 1px solid #e2e8f0;
+    background: #fafafc;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Attributes List */
+.attr-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.attr-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.attr-row:first-child {
+    padding-top: 0;
+}
+
+.attr-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.attr-label {
+    flex: 2;
+    font-size: 0.85rem;
+    color: #718096;
+    font-weight: 500;
+}
+
+.attr-value {
+    flex: 1;
+    font-size: 0.9rem;
+    color: #2d3748;
+    font-weight: 700;
+}
+
+.attr-unit {
+    font-size: 0.8rem;
+    color: #a0aec0;
+}
+
+.attr-status {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.status-pending {
+    background: #edf2f7;
+    color: #718096;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+/* Table Styles */
+.firehydrants-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.firehydrants-table th {
+    text-align: left;
+    padding: 0.75rem 1.5rem;
+    color: #718096;
+    font-weight: 700;
+    border-bottom: 2px solid #e2e8f0;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.firehydrants-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #edf2f7;
+    color: #2d3748;
+}
+
+.firehydrants-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Gauges Grid */
+.firehydrants-gauges-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .firehydrants-gauges-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .firehydrants-gauges-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.firehydrants-gauge-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.firehydrants-gauge-arc-wrapper {
+    position: relative;
+    width: 160px;
+    height: 80px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.firehydrants-gauge-arc-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 15px solid #edf2f7;
+    box-sizing: border-box;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+}
+
+.firehydrants-gauge-percentage {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #a0aec0;
+}
+
+.firehydrants-gauge-labels {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.firehydrants-gauge-threshold-text {
+    font-size: 0.75rem;
+    color: #a0aec0;
+}
+
+/* Badges */
+.badge-tag {
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+.attr-tag {
+    background: #fffaf0;
+    color: #c05621;
+}
+
+.gauge-tag {
+    background: #faf5ff;
+    color: #805ad5;
+}
+
+.table-tag {
+    background: #ebf8ff;
+    color: #3182ce;
+}
